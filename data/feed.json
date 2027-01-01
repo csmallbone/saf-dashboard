@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T15:47:26Z",
+ "updated_at": "2027-01-01T16:06:12Z",
  "updated_by": "GitHub Action",
  "jet": {
   "iata": {
    "usd_bbl": 125.77,
    "wow_pct": 1.2,
    "period": "latest week (≈ w/e 25 Dec 2026)",
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "source": "IATA Jet Fuel Price Monitor (S&P Global Platts data)",
    "url": "https://www.iata.org/en/publications/economics/fuel-monitor/"
   },
